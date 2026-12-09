@@ -43,7 +43,7 @@
 		"eslint-config-prettier": "10.1.9",
 		"eslint-plugin-svelte": "3.24.1",
 		"file-saver": "2.0.5",
-		"glob": "13.0.7",
+		"glob": "14.0.6",
 		"globals": "17.14.0",
 		"html-to-image": "1.11.13",
 		"neverthrow": "8.2.0",
