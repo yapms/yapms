@@ -222,12 +222,10 @@
 								class="rounded-md px-1 text-end resizing-input-split"
 							/>
 						{/if}
-						<span
-							>/{$SplitRegionModalStore.region?.value})
-							{((candidate.count / ($SplitRegionModalStore.region?.value ?? 1)) * 100).toFixed(
-								2
-							)}%</span
-						>
+						<span>
+							/{$SplitRegionModalStore.region?.value})
+							{((candidate.count / ($SplitRegionModalStore.region?.value ?? 1)) * 100).toFixed(2)}%
+						</span>
 					</div>
 				</div>
 				<input

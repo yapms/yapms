@@ -103,9 +103,9 @@
 							{#if isTossupCandidate(candidateId)}
 								<span class="truncate font-medium">{$TossupCandidateStore.name}</span>
 							{:else}
-								<span class="truncate font-medium"
-									>{$CandidatesTable.get(candidateId)?.name ?? ''}</span
-								>
+								<span class="truncate font-medium">
+									{$CandidatesTable.get(candidateId)?.name ?? ''}
+								</span>
 							{/if}
 
 							<button

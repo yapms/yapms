@@ -81,15 +81,15 @@
 		<button class="btn btn-sm snap-start" onclick={openCandidateModal}>Candidates</button>
 		<button class="btn btn-sm snap-start" onclick={newImportedMap}>Custom</button>
 		<button class="btn btn-sm snap-start" onclick={openOptions}>Options</button>
-		<button class="btn btn-sm snap-start" onclick={openMode}
-			>Mode: <b>{$ModeStore.toUpperCase()}</b></button
-		>
+		<button class="btn btn-sm snap-start" onclick={openMode}>
+			Mode: <b>{$ModeStore.toUpperCase()}</b>
+		</button>
 		<button class="btn btn-sm snap-start" onclick={openShare}>Share</button>
 		<button class="btn btn-sm snap-start" onclick={openTheme}>Theme</button>
 		<button class="btn btn-sm snap-start" onclick={openTools}>Tools</button>
-		<button class="btn btn-sm snap-end" onclick={openAuth}
-			>{$PocketBaseStore.authStore.isValid ? 'Account' : 'Login'}</button
-		>
+		<button class="btn btn-sm snap-end" onclick={openAuth}>
+			{$PocketBaseStore.authStore.isValid ? 'Account' : 'Login'}
+		</button>
 	</div>
 	<div class="divider divider-horizontal m-0 w-0" class:hidden={isOverflow === false}></div>
 	<button class="btn btn-sm btn-neutral" onclick={togglePresentationMode}>
