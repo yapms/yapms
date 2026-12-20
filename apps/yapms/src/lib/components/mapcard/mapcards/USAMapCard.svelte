@@ -44,9 +44,9 @@
 					route: '/app/usa/house/2028/blank'
 				},
 				{
-					label: '2024 Results',
-					modalLabel: '2024 House Results',
-					route: '/app/usa/house/2024310/results'
+					label: '2026 Results',
+					modalLabel: '2026 House Results',
+					route: '/app/usa/house/2026307/results'
 				}
 			]
 		},

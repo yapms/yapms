@@ -40,7 +40,7 @@
 		/>
 		<span style:color={textColor}>{color}</span>
 	</button>
-	<button class="btn btn-sm btn-error join-item" onclick={removeColor}
-		><MinusCircle class="w-6 h-6" /></button
-	>
+	<button class="btn btn-sm btn-error join-item" onclick={removeColor}>
+		<MinusCircle class="w-6 h-6" />
+	</button>
 </div>

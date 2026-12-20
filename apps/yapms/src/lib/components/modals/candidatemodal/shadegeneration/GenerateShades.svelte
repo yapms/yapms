@@ -37,6 +37,8 @@
 	<button
 		class="btn btn-sm btn-primary mb-1"
 		onclick={generateExtraColors}
-		disabled={generateAmount < 1}>Generate Shades</button
+		disabled={generateAmount < 1}
 	>
+		Generate Shades
+	</button>
 </div>

@@ -8,6 +8,11 @@
 			showInModal: true,
 			routes: [
 				{
+					label: '2026',
+					modalLabel: 'House 2026',
+					route: '/app/usa/house/2026/blank'
+				},
+				{
 					label: '2024',
 					modalLabel: 'House 2024',
 					route: '/app/usa/house/2024/blank'

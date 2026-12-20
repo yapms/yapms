@@ -86,9 +86,9 @@
 			</select>
 		{/if}
 		<div class="tooltip tooltip-left" data-tip="Split Region">
-			<button on:click={() => splitRegion(region.id)} class="btn btn-xs mx-2"
-				><Sliders class="w-4 h-4" /></button
-			>
+			<button on:click={() => splitRegion(region.id)} class="btn btn-xs mx-2">
+				<Sliders class="w-4 h-4" />
+			</button>
 		</div>
 	</div>
 {/if}

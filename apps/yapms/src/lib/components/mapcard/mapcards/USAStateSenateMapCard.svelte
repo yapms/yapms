@@ -8,16 +8,16 @@
 			showInModal: false,
 			routes: [
 				{
-					label: 'Michigan',
-					route: '/app/usa/mi_upper/2024208/blank'
+					route: '/app/usa/ga_upper/2022/blank',
+					label: 'Georgia'
 				},
 				{
-					label: 'Minnesota',
-					route: '/app/usa/mn_upper/2022/blank'
+					route: '/app/usa/nc_upper/2023298/blank',
+					label: 'North Carolina'
 				},
 				{
-					label: 'Wisconsin',
-					route: '/app/usa/wi_upper/2024050/blank'
+					route: '/app/usa/pa_upper/2022/blank',
+					label: 'Pennsylvania'
 				},
 				{
 					label: 'Virginia',
@@ -26,21 +26,21 @@
 			]
 		},
 		{
-			label: 'Competitive in 2026',
+			label: 'Competitive in 2028',
 			showOnCard: true,
 			showInModal: false,
 			routes: [
 				{
-					label: 'Arizona',
-					route: '/app/usa/az_upper/2022/blank'
+					label: 'Georgia',
+					route: '/app/usa/ga_upper/2022/blank'
 				},
 				{
-					label: 'Michigan',
-					route: '/app/usa/mi_upper/2024208/blank'
+					label: 'Pennsylvania',
+					route: '/app/usa/pa_upper/2022/blank'
 				},
 				{
-					label: 'Minnesota',
-					route: '/app/usa/mn_upper/2022/blank'
+					label: 'Texas',
+					route: '/app/usa/tx_upper/2022/blank'
 				},
 				{
 					label: 'Wisconsin',
@@ -117,12 +117,12 @@
 					label: 'Florida 2022'
 				},
 				{
-					route: '/app/usa/ga_upper/2023363/blank',
-					label: 'Georgia 2024'
+					route: '/app/usa/ga_upper/2022/blank',
+					label: 'Georgia 2022, 2028-2030'
 				},
 				{
-					route: '/app/usa/ga_upper/2022/blank',
-					label: 'Georgia 2022'
+					route: '/app/usa/ga_upper/2023363/blank',
+					label: 'Georgia 2024-2026'
 				},
 				{
 					route: '/app/usa/hi_upper/2022/blank',

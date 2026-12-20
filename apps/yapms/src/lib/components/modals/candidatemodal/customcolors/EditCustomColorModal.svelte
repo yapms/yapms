@@ -40,16 +40,18 @@
 					onDelete={() => deleteColor(index)}
 				/>
 			{/each}
-			<button class="btn btn-sm btn-success" onclick={addColor}
-				><PlusCircle class="w-6 h-6" /></button
-			>
+			<button class="btn btn-sm btn-success" onclick={addColor}>
+				<PlusCircle class="w-6 h-6" />
+			</button>
 		</div>
 	</div>
 	<div slot="action">
 		<button
 			class="btn btn-success"
 			onclick={confirm}
-			disabled={$EditCustomColorModalStore.customColor.length < 1}>Confirm</button
+			disabled={$EditCustomColorModalStore.customColor.length < 1}
 		>
+			Confirm
+		</button>
 	</div>
 </ModalBase>

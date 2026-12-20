@@ -16,7 +16,9 @@
 			on:click={() => {
 				history.back();
 			}}
-			class="btn btn-lg btn-block max-w-xl">Previous Page</button
+			class="btn btn-lg btn-block max-w-xl"
 		>
+			Previous Page
+		</button>
 	</div>
 </div>
